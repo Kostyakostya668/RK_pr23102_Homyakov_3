@@ -17,10 +17,10 @@
 
         <StackPanel x:Name="spFunc" Grid.Row="2" Orientation="Horizontal">
             <Button x:Name="btSearch" Content="Поиск" Margin="15,15"  Padding="20,5" Click="btSearch_Click"/>
-            <ComboBox Name="cbSort" SelectionChanged="cbSort_SelectionChanged" Margin="15,15" Padding="40,5">
-                <ComboBoxItem>Просто</ComboBoxItem>
-                <ComboBoxItem>Только имя</ComboBoxItem>
-                <ComboBoxItem>Только фамилия</ComboBoxItem>
+            <TextBox x:Name="tbFind" Margin="15,15" Padding="100,5"/>
+            <ComboBox Name="cbSort" Margin="15,15" Padding="40,5">
+                <ComboBoxItem>По убыванию</ComboBoxItem>
+                <ComboBoxItem>По возрастанию</ComboBoxItem>
             </ComboBox>
         </StackPanel>
 

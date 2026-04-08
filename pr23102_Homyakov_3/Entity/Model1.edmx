@@ -847,7 +847,7 @@
             </Dependent>
           </ReferentialConstraint>
         </Association>
-        <EntityContainer Name="Entities" annotation:LazyLoadingEnabled="true">
+        <EntityContainer Name="Entities1" annotation:LazyLoadingEnabled="true">
           <EntitySet Name="Attestation" EntityType="Self.Attestation" />
           <EntitySet Name="Criteria" EntityType="Self.Criteria" />
           <EntitySet Name="Discipline" EntityType="Self.Discipline" />
@@ -941,7 +941,7 @@
     <!-- C-S mapping content -->
     <edmx:Mappings>
       <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
-        <EntityContainerMapping StorageEntityContainer="Хранилище ModelContainer" CdmEntityContainer="Entities">
+        <EntityContainerMapping StorageEntityContainer="Хранилище ModelContainer" CdmEntityContainer="Entities1">
           <EntitySetMapping Name="Attestation">
             <EntityTypeMapping TypeName="Model.Attestation">
               <MappingFragment StoreEntitySet="Attestation">
